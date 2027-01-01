@@ -248,5 +248,7 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 # Vendor MiuiCamera
 -include device/xiaomi/tapas-miuicamera/BoardConfig.mk
 
+-include vendor/lineage/config/BoardConfigReservedSize.mk
+
 # Include the proprietary files BoardConfig.
 include vendor/xiaomi/tapas/BoardConfigVendor.mk
