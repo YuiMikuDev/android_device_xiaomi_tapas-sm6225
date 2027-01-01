@@ -639,7 +639,3 @@ PRODUCT_COPY_FILES += \
 # windows when freeform support is on at boot.
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.freeform_window_management.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.freeform_window_management.xml
-
-# Dolby Atmos (needs the vendor's Dolby effect and service)
-PRODUCT_PACKAGES += \
-    ZeroDolby
