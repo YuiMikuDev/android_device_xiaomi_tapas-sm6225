@@ -11,7 +11,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/xiaomi/tapas/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/zeroone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 
 PRODUCT_NAME := lineage_tapas
@@ -27,3 +27,16 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Redmi/tapas_global/tapas:15/AQ3A.240829.003/OS2.0.205.0.VMTMIXM:user/release-keys \
     DeviceProduct=tapas
 
+# Zero One 
+
+# Boot animation size
+TARGET_SCREEN_HEIGHT := 2400
+TARGET_SCREEN_WIDTH := 1080
+
+WITH_GMS := false
+WITH_REVANCED := false
+ZEROONE_BOOTANIMATION := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
+TARGET_SUPPORTS_BLUR := false
+TARGET_REVERSE_CHARGING_TYPE := wired
+ZEROONE_MAINTAINER := KamiinarappCI×YuiMiku
