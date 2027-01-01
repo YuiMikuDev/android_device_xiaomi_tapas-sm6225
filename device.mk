@@ -627,3 +627,15 @@ $(call inherit-product-if-exists, device/xiaomi/tapas-miuicamera/device.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/xiaomi/tapas/tapas-vendor.mk)
+
+# ZeroEngine: the app and its init script
+$(call inherit-product-if-exists, packages/apps/ZeroEngine/zeroengine.mk)
+
+# ZeroEngine's device config (see below)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/zeroengine/device.json:$(TARGET_COPY_OUT_PRODUCT)/etc/zeroengine/device.json
+
+# ZeroEngine opens apps in floating windows over games. The WM shell only sets up freeform
+# windows when freeform support is on at boot.
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.software.freeform_window_management.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.freeform_window_management.xml
