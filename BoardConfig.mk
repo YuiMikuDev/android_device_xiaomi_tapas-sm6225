@@ -250,3 +250,6 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # Include the proprietary files BoardConfig.
 include vendor/xiaomi/tapas/BoardConfigVendor.mk
+
+# After BOARD_USES_QCOM_HARDWARE is set
+-include packages/apps/ZeroEngine/BoardConfig.mk
