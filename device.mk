@@ -627,3 +627,8 @@ $(call inherit-product-if-exists, device/xiaomi/tapas-miuicamera/device.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/xiaomi/tapas/tapas-vendor.mk)
+
+# Keys
+-include vendor/private/keys/keys.mk
+
+
